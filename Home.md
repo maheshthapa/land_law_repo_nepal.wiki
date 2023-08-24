@@ -3,8 +3,13 @@
 
 
 <ul>
- <li> Constitution </li>
+ <li> Constitution संविधान </li>
  <li> Acts </li>
+ <li> Regulations </li>
+ <li> Rules </li>
+ <li> Directives </li>
+ <li> Guidelines </li>
+ <li> Strategies </li>
 </ul>
 
 
