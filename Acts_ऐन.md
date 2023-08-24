@@ -1,4 +1,5 @@
-# This page lists the acts in the repository.
+# List of Acts in the collection.
+# रिपोजेटोरीमा रहेका ऐनहरुको तालिका
 
 
 <ul>
