@@ -4,7 +4,7 @@
 
 <ul>
  <li> Constitution - संविधान </li>
- <li> [Acts - ऐन](https://github.com/maheshthapa/land_law_repo_nepal/tree/main/acts_%E0%A4%90%E0%A4%A8) </li>
+ <li> Acts - ऐन </li>
  <li> Regulations - नियमावली </li>
  <li> Rules - नियम </li>
  <li> Directives - निर्देशिका </li>
