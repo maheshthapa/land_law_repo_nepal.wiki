@@ -1,10 +1,10 @@
- Repository of land laws and relevant documents pertinent to Nepal 
-<p> This repository is a collection of legal and non-legal documents relevant to land in Nepal. </p>
+Repository of official documents relevant to land in Nepal
+<p> Access documents by clicking on the links. </p>
 
 
 - Constitution - संविधान 
 - Acts - ऐन 
-  - गुठी संस्थान ऐन, २०३३ 
+  - गुठी संस्थान ऐन, २०३३ - [Guthi_Sansthan_Ain_2033](https://github.com/maheshthapa/land_law_repo_nepal/blob/main/Collection/Acts/Guthi_Sansthan_Ain_2033.pdf)
   - जग्गा नापजाँच ऐन, २०१९
   - जग्गा प्राप्ति ऐन, २०३४
   - बिर्ता उन्मुलन ऐन, २०१६
