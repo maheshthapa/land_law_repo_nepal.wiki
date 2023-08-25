@@ -2,9 +2,9 @@
 <p> This repository is a collection of legal and non-legal documents relevant to land in Nepal. </p>
 
 
-* Constitution - संविधान 
-* Acts - ऐन 
- * गुठी संस्थान ऐन, २०३३ 
+- Constitution - संविधान 
+- Acts - ऐन 
+  - गुठी संस्थान ऐन, २०३३ 
 * Regulations - नियमावली 
 * Rules - नियम 
 * Directives - निर्देशिका 
