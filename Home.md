@@ -11,7 +11,10 @@ Repository of official documents relevant to land in Nepal
   - भूउपयोग ऐन, २०७६ - [Landuse Act of 2076](https://github.com/maheshthapa/land_law_repo_nepal/blob/main/Collection/Acts/Landuse_Act_of_2076.pdf) 
   - भूमि प्रशासन ऐन, २०२४ - [Land Administration Act of 2024](https://github.com/maheshthapa/land_law_repo_nepal/blob/main/Collection/Acts/Land_Administration_Act_of_2024.pdf)
   - भूमि सम्बन्धी ऐन (छैठौं संसोधन २०६१), २०२१ - [https://github.com/maheshthapa/land_law_repo_nepal/blob/main/Collection/Acts/Land_Relatated_Act_of_2061_Sixth_Amendment_2061.pdf](Land Relevant Act (Sixth Amendment 2061) of 2021)
-  - भूमि सम्बन्धी ऐन (आठौं संसोधन २०७६), २०२१ - [Land Relevant Act (Eighth Amendment 2076) of 2021](https://github.com/maheshthapa/land_law_repo_nepal/blob/main/Collection/Acts/Land_Related_Act_of_2021_Eighth_Amendment_2076.pdf)
+
+  - भूमि सम्बन्धी ऐन (आठौं संसोधन २०७६), २०२१ - [Land Relevant Act (Sixth Amendment 2061) of 2021](https://github.com/maheshthapa/land_law_repo_nepal/blob/main/Collection/Acts/Land_Related_Act_of_2021_Eighth_Amendment_2076.pdf)
+
+
 
   - मालपोत (मिन्हा) ऐन, २०१९ - [Land Revenue Exemption Act of 2019](https://github.com/maheshthapa/land_law_repo_nepal/blob/main/Collection/Acts/Land_Revenue_Exemption_Act_of_2019.pdf)
 
