@@ -1,6 +1,6 @@
 List of Acts
 
-- गुठी संस्थान ऐन, २०३३ - [Guthi Sansthan Act of 2033](https://github.com/maheshthapa/land_law_repo_nepal/blob/main/Collection/Acts/Guthi_Sansthan_Ain_2033.pdf)
+ - गुठी संस्थान ऐन, २०३३ - [Guthi Sansthan Act of 2033](https://github.com/maheshthapa/land_law_repo_nepal/blob/main/Collection/Acts/Guthi_Sansthan_Ain_2033.pdf)
   - जग्गा नापजाँच ऐन, २०१९ - [Land Survey And Measurement Act of 2019, Eighth Amendement 2074](https://github.com/maheshthapa/land_law_repo_nepal/blob/main/Collection/Acts/Land_Survey_And_Measurement_Act_2019_Eighth_Amendment_2074.pdf) 
   - जग्गा प्राप्ति ऐन, २०३४ - [Land Acquisition Act of 2034](https://github.com/maheshthapa/land_law_repo_nepal/blob/main/Collection/Acts/Land_Acquisition_Act_2034.pdf)
   - बिर्ता उन्मुलन ऐन, २०१६ - [Birta Abolition Act of 2016](https://github.com/maheshthapa/land_law_repo_nepal/blob/main/Collection/Acts/Birta_Abolition_Act%2C%202016.pdf)
