@@ -24,4 +24,4 @@ List of Acts
 
   - मुलुकी ऐन, २०२० - [Civil Code of 2020](https://github.com/maheshthapa/land_law_repo_nepal/blob/main/Collection/Acts/Civil_Code_of_2020.pdf)
 
-  - मुलुकी देवानी (संहिता) ऐन, २०७४
+  - मुलुकी देवानी (संहिता) ऐन, २०७४ - [Civil Code of 2074](https://github.com/maheshthapa/land_law_repo_nepal/blob/main/Collection/Acts/Muluki_Civil_Code_of_2074.pdf)
