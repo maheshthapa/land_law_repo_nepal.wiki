@@ -22,6 +22,6 @@ List of Acts
 
   - मालपोत ऐन, २०३४ - [Land Revenue Act of 2034](https://github.com/maheshthapa/land_law_repo_nepal/blob/main/Collection/Acts/Land_Revenue_Act_of_2034.pdf)
 
-  - मुलुकी ऐन, २०२०
+  - मुलुकी ऐन, २०२० - [Civil Code of 2020](https://github.com/maheshthapa/land_law_repo_nepal/blob/main/Collection/Acts/Civil_Code_of_2020.pdf)
 
   - मुलुकी देवानी (संहिता) ऐन, २०७४
